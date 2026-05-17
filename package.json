@@ -1,0 +1,24 @@
+{
+  "name": "@wuchunjie/dotguard",
+  "version": "1.0.0",
+  "description": "\ud83d\udd0d Scan .env files for exposed secrets, API keys, and security risks \u2014 zero dependencies",
+  "main": "index.js",
+  "bin": {
+    "dotguard": "index.js"
+  },
+  "keywords": [
+    "env",
+    "security",
+    "scanner",
+    "secrets",
+    "dotenv",
+    "api-key",
+    "devtools",
+    "cli"
+  ],
+  "author": "wuchunjie",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ]
+}
